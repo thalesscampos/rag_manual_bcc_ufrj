@@ -1,0 +1,24 @@
+# Variáveis de ambiente — NUNCA commitar
+.env
+
+# Base vetorial local gerada pelo ChromaDB
+chroma_db/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Arquivos temporários de editores
+.DS_Store
+*.swp
+*.swo
+
+# PDF fonte
+manual_do_aluno.pdf

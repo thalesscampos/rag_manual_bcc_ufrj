@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────────
+# requirements.txt — RAG BCC/UFRJ
+#
+# Instalação:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Extração de PDF
+pdfplumber==0.11.4
+
+# Framework RAG
+langchain==0.3.25
+langchain-text-splitters==0.3.8
+langchain-google-genai==2.1.4
+langchain-chroma==0.2.4
+
+# Banco de dados vetorial
+chromadb==1.0.9
+
+# Interface gráfica
+streamlit==1.45.1
+
+# Variáveis de ambiente
+python-dotenv==1.1.0
